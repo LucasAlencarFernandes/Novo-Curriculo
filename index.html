@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lucas Alencar Fernandes | Desenvolvedor Front End</title>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="favicon.png">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #f4f6f8;
+            color: #333;
+            padding: 20px;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: auto;
+            background: #fff;
+            padding: 30px;
+            border-radius: 6px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        header {
+            display: flex;
+            align-items: center;
+            border-bottom: 2px solid #2c3e50;
+            padding-bottom: 20px;
+            margin-bottom: 25px;
+        }
+
+        .profile-img {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 3px solid #3498db;
+            margin-right: 25px;
+        }
+
+        header h1 {
+            font-size: 28px;
+            color: #2c3e50;
+        }
+
+        header h3 {
+            font-weight: normal;
+            color: #7f8c8d;
+            margin: 5px 0 10px;
+        }
+
+        .contact-info {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            font-size: 14px;
+        }
+
+        nav {
+            background: #2c3e50;
+            padding: 15px;
+            border-radius: 5px;
+            margin-bottom: 25px;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        nav a:hover {
+            color: #3498db;
+        }
+
+        section {
+            margin-bottom: 30px;
+        }
+
+        section h2 {
+            font-size: 22px;
+            color: #2c3e50;
+            border-bottom: 1px solid #ecf0f1;
+            padding-bottom: 8px;
+            margin-bottom: 15px;
+        }
+
+        section h3 {
+            color: #3498db;
+            margin-bottom: 5px;
+        }
+
+        section h4 {
+            margin-bottom: 5px;
+            color: #2c3e50;
+        }
+
+        ul {
+            padding-left: 20px;
+            margin-top: 10px;
+        }
+
+        li {
+            margin-bottom: 6px;
+        }
+
+        .date {
+            color: #7f8c8d;
+            font-style: italic;
+        }
+
+        footer {
+            text-align: center;
+            color: #7f8c8d;
+            font-size: 14px;
+            border-top: 1px solid #ecf0f1;
+            padding-top: 15px;
+            margin-top: 30px;
+        }
+
+        @media (max-width: 600px) {
+            header {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .profile-img {
+                margin-bottom: 15px;
+                margin-right: 0;
+            }
+
+            nav ul {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+
+<body>
+<div class="container">
+
+<header>
+    <img src="lucas.png" alt="Foto de Lucas Alencar Fernandes" class="profile-img">
+    <div>
+        <h1>Lucas Alencar Fernandes</h1>
+        <h3>Desenvolvedor Front End Júnior</h3>
+
+        <div class="contact-info">
+            <div>📍 São Paulo - SP</div>
+            <div>📞 (11) 98774-2090</div>
+            <div>✉️ lucasdealencarfernandes@gmail.com</div>
+            <div>💼 LinkedIn: linkedin.com/in/lucasalencarfernandes</div>
+            <div>💻 GitHub: github.com/LucasXiomi</div>
+        </div>
+    </div>
+</header>
+
+<nav>
+    <ul>
+        <li><a href="#objetivo">Objetivo</a></li>
+        <li><a href="#habilidades">Habilidades</a></li>
+        <li><a href="#formacao">Formação</a></li>
+        <li><a href="#cursos">Cursos</a></li>
+        <li><a href="#experiencia">Experiência</a></li>
+    </ul>
+</nav>
+
+<section id="objetivo">
+    <h2>Objetivo</h2>
+    <p>
+        Desenvolvedor Front End em início de carreira, com experiência em HTML, CSS, JavaScript, Git e GitHub.
+        Atuação no desenvolvimento de interfaces responsivas e suporte a ambientes corporativos.
+        Busco oportunidade para evoluir tecnicamente e contribuir com soluções web eficientes.
+    </p>
+</section>
+
+<section id="habilidades">
+    <h2>Habilidades Técnicas</h2>
+    <ul>
+        <li>HTML5 semântico</li>
+        <li>CSS3 (Flexbox, Grid, Responsividade)</li>
+        <li>JavaScript (DOM, lógica)</li>
+        <li>Git e GitHub</li>
+        <li>Noções de UX/UI</li>
+        <li>Microsoft Azure (AZ-900, AZ-104)</li>
+        <li>Suporte técnico em ambiente corporativo</li>
+    </ul>
+</section>
+
+<section id="formacao">
+    <h2>Formação Acadêmica</h2>
+    <h3>Tecnólogo em Análise e Desenvolvimento de Sistemas</h3>
+    <p>Ensino Superior – Concluído</p>
+    <p class="date">Conclusão: 2025</p>
+</section>
+
+<section id="cursos">
+    <h2>Cursos Complementares</h2>
+
+    <h3>Desenvolvimento Web – IOS</h3>
+    <ul>
+        <li>HTML, CSS e JavaScript</li>
+        <li>Git e GitHub</li>
+        <li>Projeto Integrador</li>
+        <li>Soft Skills</li>
+    </ul>
+    <p class="date">300 horas – Conclusão: 12/2025</p>
+
+    <h3>Microsoft Azure – KA Solution</h3>
+    <ul>
+        <li>Azure Fundamentals (AZ-900)</li>
+        <li>Azure Administrator (AZ-104)</li>
+    </ul>
+    <section id="cursos">
+    <h2>Cursos Complementares</h2>
+
+   
+
+    
+
+    <h3>Série Apple Teacher: Curso Básico de Mac</h3>
+    <ul>
+        <li>Introdução ao macOS e ecossistema Apple</li>
+        <li>Mesa: gerenciamento de apps, documentos e informações</li>
+        <li>Finder: organização de arquivos e pastas</li>
+        <li>Spotlight: busca rápida e eficiente</li>
+        <li>Safari: pesquisa e gerenciamento de conteúdos</li>
+        <li>Siri: assistente pessoal para produtividade</li>
+        <li>Photo Booth e Fotos: criação e organização de imagens e vídeos</li>
+        <li>Notas: anotações, listas e organização de recursos</li>
+        <li>Multitarefa: uso eficiente de múltiplos apps</li>
+        <li>Capturas de tela e marcação de elementos</li>
+        <li>Acessibilidade: recursos inclusivos para todos os usuários</li>
+        <li>Mapas: visualizações 3D e Flyover para contextos educacionais</li>
+        <li>App Store e iCloud: gerenciamento de apps e armazenamento seguro</li>
+    </ul>
+    <p class="date">2 horas – Conclusão: 01/2026</p>
+</section>
+
+</section>
+
+<section id="experiencia">
+    <h2>Experiência Profissional</h2>
+
+    <h3>C6 Bank</h3>
+    <h4>Field Service – Aprendiz</h4>
+    <p class="date">02/09/2024 – 01/01/2026</p>
+
+    <ul>
+        <h3>Associação de Advogados Gonçalves e Bruxellas</h3>
+<h4>Assistente Administrativo</h4>
+<p class="date">01/01/2025 – 31/12/2025</p>
+
+<ul>
+    <li>Realização de funções administrativas diárias</li>
+    <li>Adicionar clientes no sistema Themis</li>
+    <li>Atendimento a clientes e suporte interno</li>
+    <li>Apoio na gestão de processos internos e agenda da equipe</li>
+    <li>Controle de correspondências e relatórios administrativos</li>
+</ul>
+        <li>Suporte técnico a usuários em ambiente corporativo</li>
+        <li>Manutenção e configuração de equipamentos</li>
+        <li>Apoio a equipes de TI e infraestrutura</li>
+        <li>Atendimento conforme padrões de SLA</li>
+        <li>Contato direto com processos e sistemas de tecnologia</li>
+    </ul>
+</section>
+
+<footer>
+    <p>Atualizado em <span id="data"></span></p>
+</footer>
+
+</div>
+
+<script>
+    document.getElementById("data").textContent =
+        new Date().toLocaleDateString("pt-BR");
+</script>
+
+</body>
+</html>
